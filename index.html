@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maria K Paul · Full-Stack &amp; AI/ML</title>
+  <meta name="description" content="Maria K Paul — Integrated M.Tech CSE student in Chennai working across full-stack development and AI/ML. AWS Certified AI Practitioner.">
+  <meta name="theme-color" content="#0d0a08">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maria K Paul · Full-Stack &amp; AI/ML">
+  <meta property="og:description" content="Full-stack and AI/ML developer from Chennai. AWS Certified AI Practitioner · CGPA 9.47.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Maria K Paul — back to top">MKP<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small btn-primary" href="assets/Maria_K_Paul_Resume.pdf" download>
+          <svg class="ico"><use href="#i-download"/></svg> Résumé
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Chennai, India · Full-Stack &amp; AI/ML</p>
+        <h1 class="hero-name">Maria <em>K</em> Paul</h1>
+        <p class="hero-role">
+          <span class="prompt" aria-hidden="true">&gt;</span>
+          <span class="typed" aria-hidden="true" data-roles='["Full-stack developer","AI / ML engineer","AWS Certified AI Practitioner","Competitive programmer"]'>Full-stack developer</span><span class="caret" aria-hidden="true"></span>
+          <span class="sr-only">Full-stack developer, AI and ML engineer, AWS Certified AI Practitioner, competitive programmer.</span>
+        </p>
+        <p class="hero-lede">Computer Science student at St.&nbsp;Joseph’s College of Engineering, building across the full stack and AI/ML — from the APIs and data underneath to the models and interfaces on top.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">See my work <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="assets/Maria_K_Paul_Resume.pdf" download><svg class="ico"><use href="#i-download"/></svg> Download résumé</a>
+        </div>
+        <ul class="socials" aria-label="Profiles">
+          <li><a href="https://github.com/Maria-K-Paul" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico"><use href="#i-github"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/maria-k-paul-073b08382/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico"><use href="#i-linkedin"/></svg></a></li>
+          <li><a href="mailto:mariakpaul10@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container stats-grid reveal">
+        <div class="stat"><span class="num"><span data-count="9.47" data-decimals="2">9.47</span></span><span class="label">CGPA out of 10 · M.Tech CSE</span></div>
+        <div class="stat"><span class="num"><span data-count="96.5" data-decimals="1">96.5</span>%</span><span class="label">Class XII · CBSE (PCMB)</span></div>
+        <div class="stat"><span class="num">Top <span data-count="2">2</span>%</span><span class="label">NPTEL DBMS · IIT Kharagpur</span></div>
+        <div class="stat"><span class="num">AWS</span><span class="label">Certified AI Practitioner</span></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-num">01</span><h2 class="section-title">About</h2></div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">I’m a Computer Science student in the five-year <strong>integrated M.Tech</strong> programme at <strong>St. Joseph’s College of Engineering, Chennai</strong>, working across <strong>full-stack development</strong> and <strong>AI/ML</strong>.</p>
+            <p>I enjoy building things end to end: the back end and data, the intelligence in the middle, and the interface people actually use. I pick up new tools quickly and care about writing clean, practical code that holds up.</p>
+            <p>Outside coursework, I keep my problem solving sharp through competitive programming.</p>
+            <div class="now-card">
+              <span class="now-label">What I do</span>
+              <ul class="focus-pills">
+                <li>Full-Stack Development</li>
+                <li>AI &amp; Machine Learning</li>
+              </ul>
+            </div>
+          </div>
+          <div class="reveal" style="--d:2">
+            <h3 class="mini-head">Education</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-date">2025 – 2030</span>
+                <span class="tl-title">St. Joseph’s College of Engineering</span>
+                <span class="tl-sub">M.Tech CSE (Integrated, 5 years) · Chennai</span>
+                <span class="tl-score">CGPA 9.47 / 10</span>
+              </li>
+              <li>
+                <span class="tl-date">2019</span>
+                <span class="tl-title">Velammal Vidyalaya (Annexure)</span>
+                <span class="tl-sub">Class XII · CBSE (PCMB) · Chennai</span>
+                <span class="tl-score">96.5%</span>
+              </li>
+              <li>
+                <span class="tl-date">2017</span>
+                <span class="tl-title">Velammal Vidyalaya (Annexure)</span>
+                <span class="tl-sub">Class X · CBSE · Chennai</span>
+                <span class="tl-score">94.5%</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-num">02</span><h2 class="section-title">Skills</h2></div>
+        <div class="focus-grid">
+          <article class="card focus reveal">
+            <div class="focus-top">
+              <span class="focus-mark fm-fs" aria-hidden="true">&lt;/&gt;</span>
+              <div>
+                <span class="focus-kicker">Focus 01</span>
+                <h3 class="focus-title">Full-Stack Development</h3>
+              </div>
+            </div>
+            <p class="focus-desc">End-to-end applications: APIs and data on the back end, a usable interface on top, deployed to the cloud.</p>
+            <span class="focus-sub">Back end &amp; APIs</span>
+            <ul class="chips chips-hot"><li>FastAPI</li><li>Python</li><li>REST APIs</li></ul>
+            <span class="focus-sub">Data, apps &amp; cloud</span>
+            <ul class="chips"><li>SQL</li><li>DBMS</li><li>Streamlit</li><li>AWS</li></ul>
+          </article>
+          <article class="card focus reveal" style="--d:1">
+            <div class="focus-top">
+              <span class="focus-mark fm-ai" aria-hidden="true">AI</span>
+              <div>
+                <span class="focus-kicker">Focus 02</span>
+                <h3 class="focus-title">AI &amp; Machine Learning</h3>
+              </div>
+            </div>
+            <p class="focus-desc">Models that learn from data, from classical ML to deep learning, NLP and generative AI.</p>
+            <span class="focus-sub">Areas</span>
+            <ul class="chips chips-hot"><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>Speech Recognition</li><li>Generative AI</li></ul>
+            <span class="focus-sub">Libraries &amp; frameworks</span>
+            <ul class="chips"><li>TensorFlow</li><li>PyTorch</li><li>Hugging Face Transformers</li><li>XGBoost</li><li>NumPy</li></ul>
+          </article>
+        </div>
+        <div class="skills reveal">
+          <div class="skill-row">
+            <h3 class="skill-label">Languages</h3>
+            <ul class="chips"><li>Python</li><li>SQL</li><li>C++</li><li>C</li></ul>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-label">Spoken</h3>
+            <ul class="chips chips-quiet"><li>English · Native</li><li>Tamil · Limited working</li><li>Hindi · Elementary</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-num">03</span><h2 class="section-title">Experience</h2></div>
+        <article class="card exp reveal">
+          <div class="exp-head">
+            <div>
+              <h3 class="exp-role">AI/ML Intern</h3>
+              <p class="exp-org">TANSAM — Tamil Nadu Smart and Advanced Manufacturing Centre</p>
+            </div>
+            <div class="exp-meta">
+              <span>Jun 2026</span>
+              <span>Chennai, Tamil Nadu</span>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Trained in AI/ML foundations: AI vs. machine learning vs. deep learning, and supervised, unsupervised, semi-supervised and reinforcement learning.</li>
+            <li>Worked through regression (linear), classification (binary and multiclass logistic regression) and clustering (k-means).</li>
+            <li>Learned ensemble modelling with XGBoost and handling imbalanced datasets with SMOTE.</li>
+          </ul>
+          <ul class="tags" aria-label="Topics">
+            <li>Linear Regression</li><li>Logistic Regression</li><li>K-Means</li><li>XGBoost</li><li>SMOTE</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-num">04</span><h2 class="section-title">Projects</h2></div>
+        <div class="projects">
+
+          <div class="reveal">
+            <article class="card project tilt">
+              <div class="project-top">
+                <span class="project-idx" aria-hidden="true">01</span>
+                <span class="project-date"><span class="live-dot" aria-hidden="true"></span> Jul 2026 – Present</span>
+              </div>
+              <h3 class="project-title">Pneumonia Detection App</h3>
+              <p class="project-desc">A deep learning app that reads a chest X-ray and flags pneumonia — upload an image, get an instant prediction.</p>
+              <div class="pipeline" aria-label="Pipeline">
+                <span class="step" style="--i:0">Chest X-ray</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step" style="--i:1">NumPy resize + normalise</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step" style="--i:2">CNN · TensorFlow</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step out" style="--i:3">Normal | Pneumonia</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step" style="--i:4">Streamlit UI</span>
+              </div>
+              <div class="project-body">
+                <ul class="bullets">
+                  <li>Training a convolutional neural network in TensorFlow to classify X-rays as Normal or Pneumonia.</li>
+                  <li>Preprocessing images with NumPy — resizing and normalisation — before they reach the model.</li>
+                  <li>Building a Streamlit web app: upload an X-ray, get an instant prediction.</li>
+                </ul>
+                <aside class="project-side">
+                  <span class="mini-head">Tech stack</span>
+                  <ul class="tags"><li>Python</li><li>TensorFlow</li><li>NumPy</li><li>Streamlit</li></ul>
+                  <div class="project-links">
+                    <!-- TODO: replace with the project's repository URL (and add a live demo link once deployed) -->
+                    <a href="https://github.com/Maria-K-Paul" target="_blank" rel="noopener"><svg class="ico"><use href="#i-github"/></svg> Code <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+                  </div>
+                </aside>
+              </div>
+            </article>
+          </div>
+
+          <div class="reveal">
+            <article class="card project tilt">
+              <div class="project-top">
+                <span class="project-idx" aria-hidden="true">02</span>
+                <span class="project-date">Oct 2025</span>
+              </div>
+              <h3 class="project-title">Audio Processing &amp; Text Summarization</h3>
+              <p class="project-desc">A pipeline that turns long audio recordings into short, readable summaries using speech recognition and the Qwen 2.5 LLM.</p>
+              <div class="pipeline" aria-label="Pipeline">
+                <span class="step" style="--i:0">Long audio</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step" style="--i:1">pydub chunks</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step" style="--i:2">Google Web Speech</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step" style="--i:3">Qwen2.5-3B-Instruct</span><span class="arrow" aria-hidden="true">→</span>
+                <span class="step out" style="--i:4">Summary</span>
+              </div>
+              <div class="project-body">
+                <ul class="bullets">
+                  <li>Split and converted audio into chunks with pydub for reliable transcription.</li>
+                  <li>Transcribed each chunk through the Google Web Speech API via SpeechRecognition.</li>
+                  <li>Summarized the full transcript with the Qwen2.5-3B-Instruct LLM using PyTorch and Hugging Face Transformers.</li>
+                </ul>
+                <aside class="project-side">
+                  <span class="mini-head">Tech stack</span>
+                  <ul class="tags"><li>Python</li><li>pydub</li><li>SpeechRecognition</li><li>Google Web Speech API</li><li>HF Transformers</li><li>PyTorch</li><li>Qwen2.5-3B</li></ul>
+                  <div class="project-links">
+                    <!-- TODO: replace with the project's repository URL -->
+                    <a href="https://github.com/Maria-K-Paul" target="_blank" rel="noopener"><svg class="ico"><use href="#i-github"/></svg> Code <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+                  </div>
+                </aside>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-num">05</span><h2 class="section-title">Certifications</h2></div>
+        <div class="certs">
+          <article class="card cert reveal">
+            <span class="cert-mark mark-aws" aria-hidden="true">AWS</span>
+            <h3 class="cert-title">AWS Certified AI Practitioner</h3>
+            <p class="cert-issuer">Amazon Web Services · AIF-C01</p>
+            <div class="cert-foot">
+              <span class="cert-date">Sep 2026</span>
+              <a class="cert-link" href="https://www.credly.com/badges/d78cee3f-ee78-4076-bff3-846ed41f8334/public_url" target="_blank" rel="noopener">Verify <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card cert reveal" style="--d:1">
+            <span class="cert-mark mark-kgp" aria-hidden="true">IIT KGP</span>
+            <h3 class="cert-title">Database Management System</h3>
+            <p class="cert-issuer">NPTEL · IIT Kharagpur</p>
+            <p class="cert-badge">Elite + Silver · <strong>Top 2%</strong> · 78%</p>
+            <div class="cert-foot">
+              <span class="cert-date">Jul – Sep 2026</span>
+              <!-- TODO: add NPTEL certificate link -->
+            </div>
+          </article>
+          <article class="card cert reveal" style="--d:2">
+            <span class="cert-mark mark-iitm" aria-hidden="true">IIT M</span>
+            <h3 class="cert-title">Python for Data Science</h3>
+            <p class="cert-issuer">NPTEL · IIT Madras</p>
+            <p class="cert-badge">Elite + Silver · <strong>Top 5%</strong> · 81%</p>
+            <div class="cert-foot">
+              <span class="cert-date">Jan – Feb 2026</span>
+              <!-- TODO: add NPTEL certificate link -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CODING PROFILES ============ -->
+    <section class="section section-alt" id="profiles">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-num">06</span><h2 class="section-title">Coding profiles</h2></div>
+        <div class="profiles">
+          <a class="profile reveal" href="https://leetcode.com/u/Maria_K_Paul/" target="_blank" rel="noopener">
+            <span class="profile-mark pm-lc" aria-hidden="true">LC</span>
+            <span class="profile-name">LeetCode</span>
+            <span class="profile-handle">@Maria_K_Paul</span>
+            <svg class="ico profile-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="profile reveal" style="--d:1" href="https://codeforces.com/profile/mariakpaul10" target="_blank" rel="noopener">
+            <span class="profile-mark pm-cf" aria-hidden="true">CF</span>
+            <span class="profile-name">Codeforces</span>
+            <span class="profile-handle">@mariakpaul10</span>
+            <svg class="ico profile-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="profile reveal" style="--d:2" href="https://www.codechef.com/users/mariakpaul10" target="_blank" rel="noopener">
+            <span class="profile-mark pm-cc" aria-hidden="true">CC</span>
+            <span class="profile-name">CodeChef</span>
+            <span class="profile-handle">@mariakpaul10</span>
+            <svg class="ico profile-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="profile reveal" style="--d:3" href="https://atcoder.jp/users/MariaKPaul" target="_blank" rel="noopener">
+            <span class="profile-mark pm-ac" aria-hidden="true">AC</span>
+            <span class="profile-name">AtCoder</span>
+            <span class="profile-handle">@MariaKPaul</span>
+            <svg class="ico profile-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner reveal">
+        <span class="section-num">07</span>
+        <h2 class="contact-title">Let’s build something <em>intelligent</em>.</h2>
+        <p class="contact-lede">Open to full-stack and AI/ML internships, projects and collaborations. The fastest way to reach me is email.</p>
+        <div class="email-row">
+          <a class="email-link" href="mailto:mariakpaul10@gmail.com">mariakpaul10@gmail.com</a>
+          <button class="copy-email" type="button" data-email="mariakpaul10@gmail.com" aria-label="Copy email address">
+            <svg class="ico ico-copy"><use href="#i-copy"/></svg><svg class="ico ico-check"><use href="#i-check"/></svg>
+            <span class="copy-label">Copy</span>
+          </button>
+        </div>
+        <ul class="socials socials-center" aria-label="Profiles">
+          <li><a href="https://github.com/Maria-K-Paul" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico"><use href="#i-github"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/maria-k-paul-073b08382/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico"><use href="#i-linkedin"/></svg></a></li>
+          <li><a href="mailto:mariakpaul10@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Maria K Paul</span>
+      <span>Chennai, India</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
